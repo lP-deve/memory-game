@@ -24,7 +24,9 @@ function game(card, imgSrc) {
         if (card.classList.contains("matched")) return;
 
         card.innerHTML = `<img src="${imgSrc}" class="card">`;
+        
         card.style.transform = "rotateY(180deg)";
+        card.style.transition= "0.8s";
 
         if (!firstCard) {
             firstCard = card;
